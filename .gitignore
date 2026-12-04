@@ -1,5 +1,1 @@
-!*.c
-!*.cpp
-!*.txt
-!*.json
-.vs
+*.exe
